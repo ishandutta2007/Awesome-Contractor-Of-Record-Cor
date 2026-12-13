@@ -2,7 +2,7 @@
 
 # Awesome-Contractor-Of-Record-Cor
 
-# Top Contractor of Record (COR) Ecosystem
+## Top Contractor of Record (COR) Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Misclassification Liability Transfer, Global Contractor Compliance & Self-Hosted Classification Analysis*  
