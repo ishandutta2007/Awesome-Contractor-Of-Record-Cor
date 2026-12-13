@@ -48,18 +48,18 @@ The global Employer of Record (EOR) and Contractor of Record (COR) market is val
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub star count (descending).*
+*Sorted by GitHub Stars_Count (descending).*
 
-- **[Claude for Legal – Worker Classification Skill](https://github.com/anthropics/claude-for-legal/blob/9cecd91b/employment-legal/skills/worker-classification/SKILL.md)** [![GitHub stars](https://img.shields.io/github/stars/anthropics/claude-for-legal?style=social&color=white)](https://github.com/anthropics/claude-for-legal/stargazers)  
+- **[Claude for Legal – Worker Classification Skill](https://github.com/anthropics/claude-for-legal/blob/9cecd91b/employment-legal/skills/worker-classification/SKILL.md)** [![GitHub_Stars](https://img.shields.io/github/stars/anthropics/claude-for-legal?style=social&color=white)](https://github.com/anthropics/claude-for-legal/stargazers)  
   **The most structured open-source framework for pre-engagement classification analysis.** Part of Anthropic's `claude-for-legal` repository. Features a prospective-only hard gate and jurisdiction-aware tests (ABC test, economic-realities, common-law right-to-control) to surface misclassification risk before engaging a contractor.
 
-- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   **Comprehensive open-source HR and payroll software** built on the Frappe Framework (Python/JavaScript/Vue). Handles worker lifecycles, salary structures, tax slabs, expense claims, and compliance reporting for organizations self-hosting HR operations.
 
-- **[Payroll Engine (`Payroll-Engine/PayrollEngine`)](https://github.com/Payroll-Engine/PayrollEngine)** [![GitHub stars](https://img.shields.io/github/stars/Payroll-Engine/PayrollEngine?style=social&color=white)](https://github.com/Payroll-Engine/PayrollEngine/stargazers)  
+- **[Payroll Engine (`Payroll-Engine/PayrollEngine`)](https://github.com/Payroll-Engine/PayrollEngine)** [![GitHub_Stars](https://img.shields.io/github/stars/Payroll-Engine/PayrollEngine?style=social&color=white)](https://github.com/Payroll-Engine/PayrollEngine/stargazers)  
   **Open-source, regulation-driven payroll framework** (C# / .NET / Blazor / Docker). Designed for multi-tenant and multi-country payroll applications where tax brackets, compliance layers, and payroll logic live in configurable, stacked rules.
 
-- **[BestEOR Open Dataset (`yumaheymans/besteor-open-dataset`)](https://github.com/yumaheymans/besteor-open-dataset)** [![GitHub stars](https://img.shields.io/github/stars/yumaheymans/besteor-open-dataset?style=social&color=white)](https://github.com/yumaheymans/besteor-open-dataset/stargazers)  
+- **[BestEOR Open Dataset (`yumaheymans/besteor-open-dataset`)](https://github.com/yumaheymans/besteor-open-dataset)** [![GitHub_Stars](https://img.shields.io/github/stars/yumaheymans/besteor-open-dataset?style=social&color=white)](https://github.com/yumaheymans/besteor-open-dataset/stargazers)  
   **Community-maintained open dataset** tracking statutory minimum wages, employer contributions, compliance terms, and EOR/global employment fees across countries to assist with cross-border contractor and employee compliance research.
 
 > **Note:** No open-source project can provide **COR liability transfer**, because assuming legal liability requires regulated legal entities and capital reserves in each jurisdiction.
@@ -68,7 +68,7 @@ The global Employer of Record (EOR) and Contractor of Record (COR) market is val
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow the existing table/list format).
-3. Include: name, link, 1–2 sentence description, pricing/free-tier details (for SaaS), or GitHub star badge (for open-source).
+3. Include: name, link, 1–2 sentence description, pricing/free-tier details (for SaaS), or GitHub Stars_Badge (for open-source).
 4. Submit a PR with a short explanation.
 
 ## ⚠️ Disclaimer
